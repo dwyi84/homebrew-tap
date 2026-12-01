@@ -1,6 +1,6 @@
 cask "nightowl" do
-  version "0.6.4"
-  sha256 "57a0883c42f74da60d1d5e3a010c0951e5155cbb7d708cacba82214dff7dec55"
+  version "0.6.5"
+  sha256 "612afdb4d373960365b7234186a1b3b02d1f2f57cfbac6ad1b2071302d82f7bf"
 
   url "https://github.com/dwyi84/NightOwl/releases/download/v#{version}/NightOwl-#{version}.zip"
   name "NightOwl"
